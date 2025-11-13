@@ -1,0 +1,213 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #e5e7eb;
+  background-color: #020617;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 16px 40px;
+  min-height: 100vh;
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1.05fr;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.98);
+  border-radius: 18px;
+  padding: 16px 14px 14px;
+  border: 1px solid #111827;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.7);
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #e5e7eb;
+}
+
+.upload-box {
+  margin-top: 6px;
+  border-radius: 14px;
+  padding: 18px 14px;
+  border: 1px dashed #374151;
+  background: rgba(15, 23, 42, 0.95);
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  display: block;
+}
+
+.upload-box:hover {
+  border-color: #60a5fa;
+  color: #bfdbfe;
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.28);
+}
+
+.file-input {
+  display: none;
+}
+
+.file-info {
+  margin-top: 10px;
+  padding: 10px 11px;
+  border-radius: 12px;
+  background: #020617;
+  border: 1px solid #111827;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.file-info p {
+  margin: 0 0 4px;
+}
+
+.file-info p:last-child {
+  margin-bottom: 0;
+  opacity: 0.8;
+}
+
+.notes-box {
+  margin-top: 8px;
+  width: 100%;
+  min-height: 110px;
+  border-radius: 12px;
+  border: 1px solid #111827;
+  padding: 10px 11px;
+  font-size: 12px;
+  font-family: inherit;
+  color: #e5e7eb;
+  background: #020617;
+  resize: vertical;
+  outline: none;
+  transition: all 0.15s ease;
+}
+
+.notes-box::placeholder {
+  color: #6b7280;
+}
+
+.notes-box:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.35);
+}
+
+.error-box,
+.success-box {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.error-box {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.9);
+  color: #fecaca;
+}
+
+.success-box {
+  background: rgba(22, 163, 74, 0.16);
+  border: 1px solid rgba(74, 222, 128, 0.9);
+  color: #bbf7d0;
+}
+
+.button-row {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: #e5e7eb;
+}
+
+.btn.primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.4);
+}
+
+.btn.primary:disabled {
+  opacity: 0.6;
+  box-shadow: none;
+  cursor: default;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #9ca3af;
+  border: 1px solid #374151;
+}
+
+.btn.ghost:hover {
+  border-color: #60a5fa;
+  color: #bfdbfe;
+  transform: translateY(-1px);
+}
+
+.footer {
+  margin-top: 26px;
+  font-size: 11px;
+  color: #6b7280;
+  text-align: left;
+}
+
+/* 响应式：小屏幕下上下布局 */
+@media (max-width: 780px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding-top: 24px;
+  }
+}
